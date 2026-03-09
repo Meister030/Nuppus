@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuppu's | Catering</title>
+  <meta name="description" content="Nuppu's catering yksityisille ja yrityksille.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrapper header-row">
+      <a href="index.html" class="logo-link">
+        <img src="logo.png" alt="Nuppu's logo" class="logo">
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Avaa valikko">☰</button>
+
+      <nav class="site-nav" id="site-nav">
+        <ul>
+          <li><a href="index.html">Etusivu</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="popups.html">Pop-upit</a></li>
+          <li><a href="catering.html" class="active">Catering</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <section class="page-intro">
+      <h1>Catering</h1>
+      <p>Yksityiset juhlat, yritystilaisuudet ja full pop-up setup.</p>
+    </section>
+
+    <section class="content-grid">
+      <article class="card">
+        <h2>Small Event</h2>
+        <p>10–20 henkilölle. Sopii pienempiin juhliin ja illanviettoihin.</p>
+      </article>
+
+      <article class="card">
+        <h2>Company Event</h2>
+        <p>Yrityksille ja tapahtumiin. Selkeä toteutus ja nopea tarjoilu.</p>
+      </article>
+
+      <article class="card">
+        <h2>Full Pop-up Setup</h2>
+        <p>Uuni, tiimi ja koko pop-up-kokemus paikan päälle.</p>
+      </article>
+
+      <article class="card">
+        <h2>Mitä tarvitaan tarjouspyyntöön?</h2>
+        <ul class="simple-list">
+          <li>Päivämäärä</li>
+          <li>Paikka</li>
+          <li>Henkilömäärä</li>
+          <li>Mahdolliset erityistoiveet</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="form-section">
+      <h2>Pyydä tarjous</h2>
+      <form class="contact-form">
+        <label for="nimi">Nimi</label>
+        <input type="text" id="nimi" name="nimi">
+
+        <label for="sahkoposti">Sähköposti</label>
+        <input type="email" id="sahkoposti" name="sahkoposti">
+
+        <label for="puhelin">Puhelin</label>
+        <input type="text" id="puhelin" name="puhelin">
+
+        <label for="viesti">Viesti</label>
+        <textarea id="viesti" name="viesti" rows="6"></textarea>
+
+        <button type="submit" class="btn btn-primary">Lähetä tarjouspyyntö</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+         <div class="wrapper footer-logo">
+    <img src="logo.png" alt="Nuppu's logo" class="footer-logo-img">
+  </div>
+    <div class="wrapper footer-row">
+      <p>© Nuppu's</p>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="popups.html#kartta">Kartta</a>
+        <a href="catering.html">Yhteys</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

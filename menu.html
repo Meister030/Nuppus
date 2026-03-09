@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuppu's | Menu</title>
+  <meta name="description" content="Nuppu's menu: pizzat, dipit ja juomat.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrapper header-row">
+      <a href="index.html" class="logo-link">
+        <img src="logo.png" alt="Nuppu's logo" class="logo">
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Avaa valikko">☰</button>
+
+      <nav class="site-nav" id="site-nav">
+        <ul>
+          <li><a href="index.html">Etusivu</a></li>
+          <li><a href="menu.html" class="active">Menu</a></li>
+          <li><a href="popups.html">Pop-upit</a></li>
+          <li><a href="catering.html">Catering</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <section class="page-intro">
+      <h1>Menu</h1>
+      <p></p>
+    </section>
+
+    <nav class="sub-nav">
+      <ul>
+        <li><a href="#pizzat">Pizzat</a></li>
+        <li><a href="#dipit">Dipit</a></li>
+        <li><a href="#juomat">Juomat</a></li>
+      </ul>
+    </nav>
+
+    <section id="pizzat" class="menu-section">
+      <article class="menu-item">
+        <h2>ELLA'S</h2>
+        <p>Tomaattikastike, mozzarella, oregano, basilika, parmesaani.</p>
+        <p class="price">5 / 38</p>
+      </article>
+
+      <article class="menu-item">
+        <h2>PEEP'A RONEY</h2>
+        <p>Tomaattikastike, mozzarella, pepperoni, chilihiutale, parmesaani.</p>
+        <p class="price">6,5 / 47</p>
+      </article>
+
+      <article class="menu-item">
+        <h2>KOSKI</h2>
+        <p>Vodka-kermakastike, mozzarella, pecorino, basilika, salsiccia.</p>
+        <p class="price">7 / 50</p>
+      </article>
+
+      <article class="menu-item">
+        <h2>PUNA</h2>
+        <p>Tomaattikastike, valkosipuli, oregano, pippuri.</p>
+        <p class="price">4 / 30</p>
+      </article>
+
+      <article class="menu-item">
+        <h2>NUPPU'S PIE</h2>
+        <p>Tomaattikastike, mozzarella, pepperoni, salami, parmesaani, pickled jalapeño.</p>
+        <p class="price">6 / 46</p>
+      </article>
+
+      <article class="menu-item">
+        <h2>SPECIALS</h2>
+        <p>Päivän pizza fiiliksen mukaan.</p>
+        <p class="price">6,5 / 44</p>
+      </article>
+    </section>
+
+    <section id="dipit" class="menu-section menu-small">
+      <h2>Dipit</h2>
+      <ul class="price-list">
+        <li><span>Garlic Ranch</span><span>2</span></li>
+        <li><span>Marinara</span><span>1,5</span></li>
+        <li><span>Hot Honey</span><span>2</span></li>
+        <li><span>Truffle aioli</span><span>2,5</span></li>
+      </ul>
+    </section>
+
+    <section id="juomat" class="menu-section menu-small">
+      <h2>Juomat</h2>
+      <ul class="price-list">
+        <li><span>Coke / Coke Zero</span><span>4</span></li>
+        <li><span>Sprite / Sprite Zero</span><span>4</span></li>
+        <li><span>Pepsi Max</span><span>3</span></li>
+        <li><span>Vesi</span><span>2</span></li>
+      </ul>
+    </section>
+
+    <div class="button-row center">
+      <a href="popups.html" class="btn btn-primary">Katso pop-upit</a>
+      <a href="catering.html" class="btn">Catering</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+         <div class="wrapper footer-logo">
+    <img src="logo.png" alt="Nuppu's logo" class="footer-logo-img">
+  </div>
+    <div class="wrapper footer-row">
+      <p>© Nuppu's</p>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="popups.html#kartta">Kartta</a>
+        <a href="catering.html">Yhteys</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

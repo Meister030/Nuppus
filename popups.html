@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuppu's | Pop-upit</title>
+  <meta name="description" content="Nuppu's pop-upit, sijainnit ja reittiohjeet.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrapper header-row">
+      <a href="index.html" class="logo-link">
+        <img src="logo.png" alt="Nuppu's logo" class="logo">
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Avaa valikko">☰</button>
+
+      <nav class="site-nav" id="site-nav">
+        <ul>
+          <li><a href="index.html">Etusivu</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="popups.html" class="active">Pop-upit</a></li>
+          <li><a href="catering.html">Catering</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <section class="page-intro">
+      <h1>Pop-upit</h1>
+      <p>Täältä löytyy seuraava sijainti, reitti ja tulevat tapahtumat.</p>
+    </section>
+
+    <section class="content-grid">
+      <article class="card featured-card">
+        <h2>Seuraava pop-up</h2>
+        <p><strong>La 22.3 klo 12–18</strong></p>
+        <p>Festarialue / Helsinki</p>
+        <p>Osoite: tähän tarkka osoite</p>
+        <div class="button-row">
+          <a href="#kartta" class="btn btn-primary">Näytä kartta</a>
+          <a href="https://maps.google.com" class="btn" target="_blank">Reittiohjeet</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Tulevat pop-upit</h2>
+        <ul class="simple-list">
+          <li>Ke 2.4 klo 16–20 – JR-Rauta Oy X Nuppu's Lounas Pop-Up</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="kartta" class="map-section">
+      <h2>Sijainti kartalla</h2>
+      <div class="map-wrapper">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2136.4066451775275!2d24.936206512906285!3d60.22053807495408!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x469209c70ba570a7%3A0x139cf56b69218f7c!2sL%C3%A4kkisep%C3%A4nkuja%207%2C%2000620%20Helsinki%2C%20Suomi!5e1!3m2!1sfi!2sie!4v1773067222070!5m2!1sfi!2sie"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Google Maps kartta">
+          
+        </iframe>
+      </div>
+    </section>
+
+<section class="popup-vibe">
+
+  <h2>Tunnelma</h2>
+
+  <img src="img/vibe.png" alt="Pizza pop up atmosphere" class="vibe-img">
+
+  <p>
+    Pop-up tapahtumissa tunnelma on osa kokemusta.
+    Pizza valmistuu nopeasti ja ihmiset kokoontuvat jonoon.
+  </p>
+
+</section>
+
+    <div class="button-row center">
+      <a href="menu.html" class="btn btn-primary">Katso menu</a>
+      <a href="catering.html" class="btn">Catering</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+         <div class="wrapper footer-logo">
+    <img src="logo.png" alt="Nuppu's logo" class="footer-logo-img">
+  </div>
+    <div class="wrapper footer-row">
+      <p>© Nuppu's</p>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="popups.html#kartta">Kartta</a>
+        <a href="catering.html">Yhteys</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
